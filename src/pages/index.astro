@@ -13,33 +13,55 @@ import { products, whatsappNumber } from '../data/products.js';
       <a href="#contact">Contacto</a>
     </nav>
     <div class="lang-toggle">
-      <button class="active" data-lang="en">EN</button>
-      <button data-lang="es">ES</button>
+      <button class="active" data-lang="es">ES</button>
+      <button data-lang="en">EN</button>
     </div>
   </header>
 
+  <!-- Hero with Full-width Dashboard -->
   <section class="hero">
-    <div class="hero-text">
-      <h1>Automatiza tu cultivo <span>de hortalizas</span> con inteligencia</h1>
+    <div class="hero-content">
+      <h1>Automatiza tu <span>cultivo</span> con inteligencia</h1>
       <p>La tarjeta electrónica que monitorea pH, EC, temperatura y nutrientes. Control total para crecimientos saludables.</p>
       <div class="hero-buttons">
-        <button class="btn-primary">Empezar</button>
-        <button class="btn-secondary">Ver Demo</button>
+        <button class="btn-primary">Ver la Demo en Vivo</button>
+        <button class="btn-secondary">Hablar con un Agronomo</button>
       </div>
     </div>
-    <div class="card">
-      <!-- Placeholder image for card UI -->
-      <div style="width:100%;height:180px;background:#e2e8f0;border-radius:.5rem;margin-bottom:1rem;display:flex;align-items:center;justify-content:center;color:#4a5568;font-weight:500;">
-        Card Interface
+    
+    <!-- Dashboard visualization -->
+    <div class="dashboard">
+      <div class="dashboard-card">
+        <div class="dashboard-header">
+          <div class="dashboard-title">Dashboard Hydropiny</div>
+          <div class="status-indicator">Live</div>
+        </div>
+        <div class="dashboard-grid">
+          <div class="metric-card">
+            <div class="metric-value pulse">5.8</div>
+            <div class="metric-label">pH</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">2.1</div>
+            <div class="metric-label">EC (mS/cm)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">24°</div>
+            <div class="metric-label">Temperatura</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">78%</div>
+            <div class="metric-label">Humedad</div>
+          </div>
+        </div>
       </div>
-      <h3 style="margin-bottom:.5rem;color:#065f46;">Premium Card</h3>
-      <p style="color:#6b7280;font-size:.95rem;">Monitor completo de tu cultivo</p>
     </div>
   </section>
 
-  <section id="products">
-    <h2 class="section-title">Nuestros productos</h2>
-    <div class="product-grid">
+  <section id="products" style="padding:4rem 0; text-align:center;">
+    <h2 class="section-title">Soluciones Premium</h2>
+    <p style="color:#94a3b8; margin-bottom:2rem;">Comienza tu cultivo automatizado hoy</p>
+    <div class="product-grid" style="justify-items:center;">
       {products.map((product) => (
         <ProductCard 
           name={product.name.es} 
@@ -56,7 +78,7 @@ import { products, whatsappNumber } from '../data/products.js';
     <h3>Contacto</h3>
     <p>¿Preguntas? Envíanos un mensaje por WhatsApp</p>
     <button class="btn-secondary">
-      <a href={"https://wa.me/" + whatsappNumber + "?text=Hola%20Hydropiny,%20quiero%20información%20sobre%20el%20producto"} style="color:#065f46;display:inline-block;">
+      <a href={"https://wa.me/" + whatsappNumber + "?text=Hola%20Hydropiny"} style="color:#0b1215;display:inline-block;">
         WhatsApp Contact
       </a>
     </button>
