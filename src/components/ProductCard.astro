@@ -1,0 +1,15 @@
+---
+const { name, description, image, stripeLink, whatsappLink } = Astro.props;
+const isStripe = !!stripeLink;
+const link = stripeLink || whatsappLink;
+const buttonText = isStripe ? 'Buy on Stripe' : 'Contact';
+---
+
+<div class="product-card">
+  <img src={image} alt={name} loading="lazy" />
+  <h3>{name}</h3>
+  <p>{description}</p>
+  <button class="btn-primary" onclick={`window.open('${link}', '_blank')`}>
+    {buttonText}
+  </button>
+</div>

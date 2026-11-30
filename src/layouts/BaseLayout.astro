@@ -1,0 +1,21 @@
+---
+const { title = "Hydropiny - Tarjeta electrónica de hydroponía" } = Astro.props;
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Smart electronic card for hydroponic cultivation. Monitor pH, EC, temperature, and nutrients. Premium solutions for growers." />
+  <title>{title}</title>
+  <link rel="stylesheet" href="/src/styles/global.css" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <slot />
+  <script>
+    var lang = 'en';
+    document.querySelectorAll('.lang-toggle button').forEach(e=>e.addEventListener('click',()=>{e.classList.add('active');}));
+  </script>
+</body>
+</html>
